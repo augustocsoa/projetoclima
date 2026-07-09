@@ -1,0 +1,45 @@
+this_file: "lstmm_config.yaml"
+model_name: "lstmm"
+
+# Common Paramters
+use_cuda: no
+
+# Directories definitions
+model_output_dir: "../../outputs/networks/lstmm/"
+
+# Specific Paramters
+# units: Positive integer, dimensionality of the output space.
+units: 32
+units2: 16
+
+# activation: Activation function to use. Default: hyperbolic tangent (tanh). If you pass None, no activation is applied (ie. "linear" activation: a(x) = x).
+#activation: "relu"
+activation: "tanh"
+
+
+#recurrent_activation: Activation function to use for the recurrent step. Default: sigmoid (sigmoid). If you pass None, no activation is applied (ie. "linear" activation: a(x) = x).
+recurrent_activation: "sigmoid"
+
+# recurrent_dropout: Float between 0 and 1. Fraction of the units to drop for the linear transformation of the recurrent state. Default: 0.
+recurrent_dropout: 0.0
+
+#unroll: Boolean (default False). If True, the network will be unrolled, else a symbolic loop will be used. Unrolling can speed-up a RNN, although it tends to be more memory-intensive. Unrolling is only suitable for short sequences.
+unroll: False
+
+#use_bias: Boolean (default True), whether the layer uses a bias vector.
+use_bias: True
+
+#Number of time to consider
+look_back: 1
+
+
+#Number of dense layer (Numbers of predictions in future)
+dense: 72
+
+#loss: "mean_squared_error"
+loss: "mean_absolute_error"
+
+#optimizer: "adam"
+optimizer: "tf.keras.optimizers.RMSprop(clipvalue=1.0)"
+
+

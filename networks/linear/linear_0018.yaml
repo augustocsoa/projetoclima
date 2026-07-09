@@ -1,0 +1,16 @@
+this_file: linear_0018.yaml
+model_name: linear
+mutation: 0
+dataset_file: "../../datasets/inmet/inmet_merged_resample_day.csv"
+model_out_dir: "../../outputs/networks/"
+graph_out_dir: "../../outputs/graphs/"
+metric_out_dir: "../../outputs/stats/"
+random_seed: 13
+train_percent: 0.8
+val_percent: 0.9
+col_to_pred: pluv
+window_width: 15
+window_shift: 1
+max_epochs: 600
+optimizer: "sgd"
+units1: 1

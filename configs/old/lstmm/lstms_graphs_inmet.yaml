@@ -1,0 +1,6 @@
+this_file: "lstmm_graphs_inmet.yaml"
+model_name: "lstmm"
+database_name: "inmet"
+
+# Directories definitions
+train_history_dir: "../../outputs/networks/lstmm/inmet/"

@@ -1,0 +1,29 @@
+this_file: "baseline.yaml"
+model_name: "baseline"
+mutation: 0
+dataset_file: "../../datasets/inmet/inmet_merged_resample_day.csv"
+model_out_dir: "../../outputs/networks/"
+graph_out_dir: "../../outputs/graphs/"
+metric_out_dir: "../../outputs/stats/"
+
+random_seed: 13
+# 65-30-5
+#train_percent: 0.65
+#val_percent: 0.95
+
+# 81-17-2
+#train_percent: 0.81
+#val_percent: 0.98
+
+# 80-10-10
+train_percent: 0.8
+val_percent: 0.9
+
+# 90-5-5
+#train_percent: 0.9
+#val_percent: 0.95
+
+col_to_pred: "pluv"
+
+window_width: 30
+window_shift: 1

@@ -1,0 +1,6 @@
+this_file: "lstms_graphs_no02.yaml"
+model_name: "lstms"
+database_name: "no02"
+
+# Directories definitions
+train_history_dir: "../../outputs/networks/lstms/no02/"

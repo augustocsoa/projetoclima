@@ -1,0 +1,50 @@
+this_file: "lstms_train_inmet.yaml"
+model_name: "lstms"
+database_name: "inmet"
+
+# Common Paramters
+use_cuda: no
+
+# Directories definitions
+model_dir: "../../outputs/networks/lstms/"
+
+train_output_dir: "../../outputs/networks/lstms/inmet/"
+
+database_train_file: "../../datasets/inmet/inmet_merged_resample_day.csv"
+
+database_test_file: "../../datasets/inmet/inmet_merged_resample_day.csv"
+
+#Number of time to consider
+look_back: 1
+
+epochs: 40
+batch_size: 1
+verbose: 2
+
+
+# units: Positive integer, dimensionality of the output space.
+units: 4
+
+# activation: Activation function to use. Default: hyperbolic tangent (tanh). If you pass None, no activation is applied (ie. "linear" activation: a(x) = x).
+activation: "relu"
+
+#recurrent_activation: Activation function to use for the recurrent step. Default: sigmoid (sigmoid). If you pass None, no activation is applied (ie. "linear" activation: a(x) = x).
+recurrent_activation: "sigmoid"
+
+# recurrent_dropout: Float between 0 and 1. Fraction of the units to drop for the linear transformation of the recurrent state. Default: 0.
+recurrent_dropout: 0.0
+
+#unroll: Boolean (default False). If True, the network will be unrolled, else a symbolic loop will be used. Unrolling can speed-up a RNN, although it tends to be more memory-intensive. Unrolling is only suitable for short sequences.
+unroll: False
+
+#use_bias: Boolean (default True), whether the layer uses a bias vector.
+use_bias: True
+
+#Number of time to consider
+look_back: 1
+
+#Number of dense layer
+dense: 1
+
+loss: "mean_squared_error"
+optimizer: "adam"

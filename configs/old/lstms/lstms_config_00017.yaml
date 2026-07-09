@@ -1,0 +1,15 @@
+this_file: lstms_config.yaml
+model_name: lstms
+use_cuda: false
+model_output_dir: ../../outputs/networks/lstms/
+units: 4
+activation: "tanh"
+recurrent_activation: sigmoid
+recurrent_dropout: 0.0
+unroll: false
+use_bias: true
+look_back: 1
+dense: 1
+loss: "mean_squared_error"
+optimizer: "adam"
+epocas: 100

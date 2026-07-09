@@ -1,0 +1,23 @@
+# Steps to preprocess datasets
+
+cd preprocess
+
+## Merge dataset files in dir:
+./file-merge-script.sh -d "../datasets/no02" -f 1 -s 2 -o no02_merged.csv
+
+## Apply mean:
+python3 no02_mean.py "../datasets/no02/no02_merged.csv"
+
+## Apply resampler:
+python3 no02_resampler.py "../datasets/no02/no02_merged_mean.csv"
+
+######
+
+## Merge dataset files in dir:
+./file-merge-script.sh -d "../datasets/inmet" -f 9 -s 10 -o inmet_merged.csv
+
+## Apply resampler:
+python3 inmet_resampler.py "../datasets/inmet/inmet_merged.csv"
+====================================================================================
+
+./file-merge-script.sh -d "../datasets/inmet" -f 1 -s 10 -o inmet_merged.csv

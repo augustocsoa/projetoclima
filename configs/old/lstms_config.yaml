@@ -1,0 +1,21 @@
+this_file: lstms_config.yaml
+model_name: lstms
+
+comum:
+  model_output_dir: "../../outputs/networks/lstms/"
+
+build:
+  units: 4
+  activation: "sigmoid"
+  recurrent_activation: "sigmoid"
+  recurrent_dropout: 0.0
+  unroll: False
+  use_bias: True
+  look_back: 1
+  dense: 1
+  loss: "mean_absolute_error"
+  optimizer: "adam"
+
+train:
+test:
+eval:

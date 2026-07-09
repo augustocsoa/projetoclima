@@ -1,0 +1,32 @@
+
+# Inicializa, apagando os diretórios de saida:
+./init.sh
+
+# Roda bateria de testes
+python3 all_tests.py
+
+# Roda as redes neurais avulsas
+
+cd networks/linear/
+python3 linear.py --config_file linear_0010.yaml
+python3 linear.py --config_file linear_0018.yaml
+
+cd networks/dense/
+python3 dense.py --config_file dense_0122.yaml
+python3 dense.py --config_file dense_0126.yaml
+
+cd networks/lstm/
+python3 lstm.py --config_file lstm_0447.yaml
+python3 lstm.py --config_file lstm_0503.yaml
+
+cd ../..
+cd networks/mlp/
+python3 mlp.py --config_file mlp_0230.yaml
+python3 mlp.py --config_file mlp_0623.yaml
+
+
+#======
+# Verifica as melhores combinações
+
+
+
